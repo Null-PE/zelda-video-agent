@@ -1,5 +1,9 @@
 # 塞尔达传说视频文案AI Agent
 
+<!-- Badges will be added after GitHub repository setup -->
+<!-- [![CI](https://github.com/YOUR_USERNAME/zelda-video-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/YOUR_USERNAME/zelda-video-agent/actions/workflows/ci.yml) -->
+<!-- [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT) -->
+
 一个专门用于创作塞尔达传说游戏相关视频文案的AI agent，能够生成高质量、有创意、符合游戏主题的视频脚本和文案内容。
 
 ## 功能特性
